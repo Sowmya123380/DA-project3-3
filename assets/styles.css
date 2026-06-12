@@ -1,0 +1,118 @@
+/* =========================
+   MAIN APP
+========================= */
+
+.stApp{
+    background-color:#0F172A;
+}
+
+/* =========================
+   SIDEBAR
+========================= */
+
+section[data-testid="stSidebar"]{
+    background-color:#020617;
+    border-right:1px solid #1E293B;
+}
+
+/* =========================
+   TEXT
+========================= */
+
+h1,h2,h3,h4,h5,h6{
+    color:white !important;
+}
+
+p,label,span{
+    color:#CBD5E1 !important;
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+
+.hero{
+    background:linear-gradient(
+        135deg,
+        #2563EB,
+        #06B6D4
+    );
+    padding:50px;
+    border-radius:25px;
+    text-align:center;
+    color:white;
+    margin-bottom:25px;
+}
+
+/* =========================
+   KPI CARDS
+========================= */
+
+.metric-container{
+    background:#1E293B;
+    padding:25px;
+    border-radius:20px;
+    text-align:center;
+    border:1px solid #334155;
+    box-shadow:0px 4px 15px rgba(0,0,0,0.35);
+}
+
+.big-number{
+    font-size:48px;
+    font-weight:bold;
+    color:#38BDF8;
+}
+
+/* =========================
+   FEATURE CARDS
+========================= */
+
+.feature{
+    background:#1E293B;
+    padding:25px;
+    border-radius:20px;
+    border:1px solid #334155;
+    min-height:240px;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+
+.stButton>button{
+    width:100%;
+    background:#2563EB;
+    color:white;
+    border:none;
+    border-radius:12px;
+    height:45px;
+    font-weight:bold;
+}
+
+.stButton>button:hover{
+    background:#1D4ED8;
+}
+
+/* =========================
+   DATAFRAME
+========================= */
+
+[data-testid="stDataFrame"]{
+    background:#1E293B;
+}
+
+/* =========================
+   SUCCESS / INFO
+========================= */
+
+.stSuccess{
+    background:#064E3B !important;
+}
+
+.stInfo{
+    background:#1E3A8A !important;
+}
+
+.stWarning{
+    background:#92400E !important;
+}
